@@ -28,7 +28,9 @@ tests:
       imports:
         - evalidate
       pip_check: true
-      python_version: ${{ python_min }}.*
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
 
 about:
   summary: Validation and secure evaluation of untrusted python expressions
