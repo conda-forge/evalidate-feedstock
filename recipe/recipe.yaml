@@ -1,5 +1,5 @@
 context:
-  version: "2.1.9"
+  version: "2.2.0"
 
 package:
   name: evalidate
@@ -7,7 +7,7 @@ package:
 
 source:
   - url: https://pypi.org/packages/source/e/evalidate/evalidate-${{ version }}.tar.gz
-    sha256: 56d19056e5aaf401bfc1904732e57f8c02d11f8290f649b183315a203773b78e
+    sha256: fc41165605935d9159683a15105ace8b1e4327707912883be83caf3c517061bd
 
 build:
   number: 0
